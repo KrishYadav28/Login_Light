@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>MOOKIT | Sign in</title><link rel="stylesheet" href="style.css">
+<script src="script.js" defer></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r134/three.min.js" defer></script>
+<script id="vanta-lines-script" src="https://cdn.jsdelivr.net/npm/vanta@0.5.24/dist/vanta.globe.min.js" defer></script>
+</head><body>
+<div id="lines-background" aria-hidden="true"></div>
+<main class="layout">
+<img class="site-logo" src="images/hello-iitk.png" width="2172" height="724" alt="IIT Kanpur seal and HELLO IITK">
+<section class="showcase" aria-label="Learning features"><div class="slides" id="slides"><img class="active" src="images/slide-1.webp" alt="MOOKIT student learning hub"><img src="images/slide-2.webp" alt="Course dashboard"><img src="images/slide-3.webp" alt="Interactive live class"><img src="images/slide-4.webp" alt="Quizzes and assignments"><img src="images/slide-5.webp" alt="Learning analytics"><img src="images/slide-6.webp" alt="Certificate of completion"></div></section>
+<section class="login" aria-labelledby="sign-in-heading">
+  <h1 id="sign-in-heading">Sign in</h1>
+  <p class="intro">Use your IITK CC username. This text is configurable from the theme. We can add text as per our site needs.</p>
+
+  <form id="login-form" method="post">
+    <label class="field-label" for="username">Username/Email</label>
+    <div class="field">
+      <svg class="field-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <rect x="3" y="5" width="18" height="14" rx="2"/>
+        <path d="m3 7 9 6 9-6"/>
+      </svg>
+      <input id="username" name="username" autocomplete="username" placeholder="Enter your username or email" required aria-describedby="helper">
+    </div>
+    <p id="helper">Non IITK users can login using their email id.</p>
+
+    <div class="password-label">
+      <label class="field-label" for="password">Password</label>
+      <a href="#" id="forgot">Forgot password?</a>
+    </div>
+    <div class="field password-wrap">
+      <svg class="field-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <rect x="4" y="10" width="16" height="11" rx="2"/>
+        <path d="M8 10V7a4 4 0 0 1 8 0v3"/>
+        <circle cx="12" cy="15.5" r="1"/>
+      </svg>
+      <input id="password" name="password" type="password" autocomplete="current-password" placeholder="Enter IITK CC Password" required>
+      <button id="toggle" type="button" aria-label="Show password" aria-pressed="false">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true">
+          <path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12Z"/>
+          <circle cx="12" cy="12" r="3"/>
+        </svg>
+      </button>
+    </div>
+
+    <label class="remember">
+      <input type="checkbox" name="remember" value="1">
+      <span>Remember Me</span>
+    </label>
+    <button class="submit" type="submit">Sign In</button>
+    <p id="status" role="status"></p>
+  </form>
+
+  <p class="support">
+    Trouble signing in? Contact support:<br>
+    <a href="mailto:mookit@iitk.ac.in">mookit@iitk.ac.in</a>
+    <span aria-hidden="true">&middot;</span>
+    <a href="tel:+915122594200">+91 512 259 4200</a>
+  </p>
+</section>
+</main></body></html>
